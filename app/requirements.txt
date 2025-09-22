@@ -1,0 +1,40 @@
+# SpaceGuard Safety Equipment Detection System
+# Dependencies for Desktop Application
+
+# Core AI/ML Libraries
+ultralytics>=8.0.0          # YOLOv11 detection model
+torch>=1.8.0                # PyTorch backend for YOLO
+torchvision>=0.9.0          # Computer vision utilities
+
+# Computer Vision & Image Processing
+opencv-python>=4.5.0        # OpenCV for image/video processing
+pillow>=8.0.0               # PIL for image handling in GUI
+numpy>=1.20.0               # Numerical computing
+
+# GUI Framework (Built-in with Python)
+# tkinter - included with Python standard library
+
+# Optional GPU Acceleration (uncomment if GPU available)
+# torch-audio>=0.8.0        # Audio processing (if needed)
+
+# Development/Testing Dependencies (optional)
+# pytest>=6.0.0             # Unit testing
+# flake8>=3.8.0             # Code linting
+
+# Platform-specific dependencies
+# For macOS users:
+# - Install PyTorch with Metal Performance Shaders: 
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+
+# For Windows users with CUDA:
+# - Install CUDA-enabled PyTorch:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+
+# Minimum Python version: 3.8+
+# Recommended: Python 3.10 or 3.11
+
+# Installation Instructions:
+# 1. Create virtual environment: python -m venv spaceguard_env
+# 2. Activate: source spaceguard_env/bin/activate (Linux/Mac) or spaceguard_env\Scripts\activate (Windows)
+# 3. Install: pip install -r requirements.txt
+# 4. Run: python spaceguard_app.py
